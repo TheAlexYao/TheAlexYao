@@ -1,17 +1,13 @@
 <a href="https://aineko.cat"><img src="./assets/banner.png" width="100%" alt="Aineko blue banner with a large cream halftone cat. Text: aineko. Alex Yao, Mexico City. I build games and agents. Aineko Games, Agent-J+, CatchFrase. Button: aineko.cat. Play to find out."></a>
 
-I run **[Aineko Games](https://aineko.cat)**, an indie games studio building a nostalgia engine. The plan is 100 games, built in the open with AI tools. Five builds so far; three you can play today.
+I run **[Aineko Games](https://aineko.cat)**, an indie games studio building a nostalgia engine. The plan is 100 games, built in the open with AI tools.
 
 I also build and teach with the **[Agent-J+](https://agent-j-plus.com)** team, and I'm making **CatchFrase**, a language-learning app.
-
-**Now:** building Skyline Tower and Splicearium, plus a Roblox game, +1 Warrior Evolution.
 
 ## Games
 
 <p align="center">
-<a href="https://www.spawn.co/@yao/beyond-the-gate"><img src="./assets/game-001-beyond-the-gate.png" width="49%" alt="No. 001, Beyond the Gate. Playable. A halftone wall with a gate opening and mist rising inside it."></a>
-<a href="https://aineko.cat/games/skyline-tower/"><img src="./assets/game-002-skyline-tower.jpg" width="49%" alt="No. 002, Skyline Tower. Building. Cover art from the game."></a>
-<a href="https://aineko.cat/games/splicearium/"><img src="./assets/game-003-splicearium.jpg" width="49%" alt="No. 003, Splicearium. Building. Cover art from the game."></a>
+<a href="https://www.spawn.co/@yao/beyond-the-gate"><img src="./assets/game-001-beyond-the-gate.jpg" width="49%" alt="No. 001, Beyond the Gate. Playable. Cover art from the game."></a>
 <a href="https://fta.aineko.cat"><img src="./assets/game-004-french-theft-auto.jpg" width="49%" alt="No. 004, French Theft Auto. Playable. Cover art from the game."></a>
 <a href="https://www.spawn.co/@yao/iron-crawler"><img src="./assets/game-005-iron-crawler.jpg" width="49%" alt="No. 005, Iron Crawler. Playable. Cover art from the game."></a>
 <a href="https://aineko.cat"><img src="./assets/game-count.png" width="49%" alt="005 of 100. A grid of 100 dots with five filled: one dot, one game."></a>
@@ -20,8 +16,6 @@ I also build and teach with the **[Agent-J+](https://agent-j-plus.com)** team, a
 | No. | Game | Status | Links |
 |:--|:--|:--|:--|
 | 001 | Beyond the Gate | <kbd>PLAYABLE</kbd> | [Play](https://www.spawn.co/@yao/beyond-the-gate) · [Page](https://aineko.cat/games/beyond-the-gate/) |
-| 002 | Skyline Tower | <kbd>BUILDING</kbd> | [Page](https://aineko.cat/games/skyline-tower/) |
-| 003 | Splicearium | <kbd>BUILDING</kbd> | [Page](https://aineko.cat/games/splicearium/) |
 | 004 | French Theft Auto | <kbd>PLAYABLE</kbd> | [Play](https://fta.aineko.cat) · [Page](https://aineko.cat/games/french-theft-auto/) |
 | 005 | Iron Crawler | <kbd>PLAYABLE</kbd> | [Play](https://www.spawn.co/@yao/iron-crawler) · [Page](https://aineko.cat/games/iron-crawler/) |
 
@@ -30,8 +24,6 @@ I also build and teach with the **[Agent-J+](https://agent-j-plus.com)** team, a
 <br>
 
 - **Beyond the Gate.** Leave the last walled outpost, bet your pack against the mist-choked wilds, build broken weapon combos, and extract alive.
-- **Skyline Tower.** Stack glowing cutaway floors on a rainy Tokyo block, chain neighbor combos, and press one key to step inside in 3D.
-- **Splicearium.** Walk 360 degrees around a sunlit oceanarium, splice alien fish hybrids, and stroll through an infinite community gallery.
 - **French Theft Auto.** Good boys eat treats in the streets of Miami. Sprint, hop, slide, and take a joyride as a French Bulldog on a sunny beachfront.
 - **Iron Crawler.** Deploy from a giant rolling desert fortress, harvest monster fuel on live broadcast, draft Sponsor Pod perks, and beat gate lockdown.
 
@@ -43,20 +35,15 @@ Pick one and play. Then heart the ones you want finished next on [aineko.cat](ht
 
 <table>
 <tr>
-<td valign="top" width="33%">
+<td valign="top" width="50%">
 <b><a href="https://agent-j-plus.com">Agent-J+</a></b><br>
 <sub><kbd>AI CLIENTS</kbd></sub><br><br>
 Helps people land their first paying AI client, with a 13-week Agent Operator Roadmap and five live calls a week. I build and teach with the team.
 </td>
-<td valign="top" width="33%">
+<td valign="top" width="50%">
 <b>CatchFrase</b><br>
 <sub><kbd>LANGUAGE APP</kbd></sub><br><br>
 Learn a language by collecting your real life in it. Point your camera at an object, and CatchFrase turns it into a vocabulary card.
-</td>
-<td valign="top" width="33%">
-<b>+1 Warrior Evolution</b><br>
-<sub><kbd>ROBLOX · IN DEVELOPMENT</kbd></sub><br><br>
-A Roblox game. Not out yet.
 </td>
 </tr>
 </table>
