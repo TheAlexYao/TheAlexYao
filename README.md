@@ -2,7 +2,7 @@
 
 Founder of **[Aineko Games](https://aineko.cat)** (indie browser and Spawn games) and **[Glass Rocket](https://glassrocketgames.com)** (Roblox studio), under **[Aineko Labs](https://ainekolabs.com)**. Lead Instructor at **[Agent-J+](https://agent-j-plus.com)**.
 
-Real production code, written by AI agents and directed by a human. Streaming builds live from St. Petersburg, FL.
+Real production code, written by AI agents and directed by a human. Based in St. Petersburg, FL, USA · [alex@alexyao.me](mailto:alex@alexyao.me).
 
 ## Games & Studios
 
@@ -32,5 +32,6 @@ Real production code, written by AI agents and directed by a human. Streaming bu
 <a href="https://x.com/TheAlexYao">X</a> ·
 <a href="https://twitch.tv/thealexyao">Twitch</a> ·
 <a href="https://youtube.com/@TheAlexYao">YouTube</a> ·
-<a href="https://www.linkedin.com/in/thealexyao/">LinkedIn</a>
+<a href="https://www.linkedin.com/in/thealexyao/">LinkedIn</a> ·
+<a href="mailto:alex@alexyao.me">alex@alexyao.me</a>
 </p>
